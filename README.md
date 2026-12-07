@@ -1,20 +1,20 @@
- <div align="center">
+<div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&height=70&lines=Saad+Ayoujil;Étudiant+en+Développement+Digital;Développement+Web+Full+Stack;Futur+Développeur+Web" alt="Présentation animée de Saad Ayoujil" />
+![Présentation animée](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&height=70&lines=Saad+Ayoujil;Etudiant+en+Developpement+Digital;Developpement+Web+Full+Stack;Futur+Developpeur+Web)
 
-  <h3>Étudiant en Développement Digital | Option Web Full Stack</h3>
+### Étudiant en Développement Digital | Option Web Full Stack
 
-  <p>Meknès, Maroc</p>
+Meknès, Maroc
 
-  <a href="https://github.com/saadayoujil-dev">
-    <img src="https://img.shields.io/badge/GitHub-saadayoujil--dev-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
 
-  <a href="https://www.linkedin.com/in/saad-ayoujil-23749343b/">
-    <img src="https://img.shields.io/badge/LinkedIn-Mon_profil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+[![GitHub](https://img.shields.io/badge/GitHub-saadayoujil--dev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saadayoujil-dev)
 
+<a href="https://www.linkedin.com/in/saad-ayoujil-23749343b/">
+  <img src="https://img.shields.io/badge/LinkedIn-Mon_profil-0A66C2?style=for-the-badge"
+       alt="LinkedIn">
+</a>
 </div>
+
 
 ---
 

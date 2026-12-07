@@ -1,20 +1,16 @@
 <div align="center">
 
-![Présentation animée](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&height=70&lines=Saad+Ayoujil;Etudiant+en+Developpement+Digital;Developpement+Web+Full+Stack;Futur+Developpeur+Web)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&height=70&lines=Saad+Ayoujil;Etudiant+en+Developpement+Digital;Developpement+Web+Full+Stack;Futur+Developpeur+Web" alt="Présentation animée">
 
 ### Étudiant en Développement Digital | Option Web Full Stack
 
 Meknès, Maroc
 
-
 [![GitHub](https://img.shields.io/badge/GitHub-saadayoujil--dev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saadayoujil-dev)
 
-<a href="https://www.linkedin.com/in/saad-ayoujil-23749343b/">
-  <img src="https://img.shields.io/badge/LinkedIn-Mon_profil-0A66C2?style=for-the-badge"
-       alt="LinkedIn">
-</a>
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mon_profil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saad-ayoujil-23749343b/)
 
+</div>
 
 ---
 
